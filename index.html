@@ -37,7 +37,7 @@ button{cursor:pointer}
 #bd{position:fixed;inset:0;z-index:-1;opacity:.9}#bd svg{width:100%;height:100%}
 .wrap{max-width:520px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) 16px 118px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
-.pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-family:var(--disp);font-size:18px;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-family:var(--disp);font-size:18px;white-space:nowrap;flex:none}.pill>*{flex:none}
 .icon{width:44px;height:44px;border-radius:14px;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;flex:none}
 .card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px}
 .muted{color:var(--soft)}.small{font-size:14px}
@@ -86,11 +86,11 @@ nav.tabs svg{width:26px;height:26px}
 for(const e of ["gesturestart","gesturechange"])document.addEventListener(e,x=>x.preventDefault(),{passive:false});
 document.addEventListener("touchmove",x=>{if(x.touches.length>1&&x.cancelable)x.preventDefault()},{passive:false});
 </script>
-<script src="art.js?v=14"></script>
-<script src="quiz.js?v=14"></script>
-<script src="quiz2.js?v=14"></script>
-<script src="quiz3.js?v=14"></script>
-<script src="quiz4.js?v=14"></script>
-<script src="app.js?v=14"></script>
+<script src="art.js?v=15"></script>
+<script src="quiz.js?v=15"></script>
+<script src="quiz2.js?v=15"></script>
+<script src="quiz3.js?v=15"></script>
+<script src="quiz4.js?v=15"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
