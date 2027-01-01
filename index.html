@@ -13,9 +13,12 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap">
 <style>
+/* Fonts are served from here, so the app asks nothing from Google. Fredoka and Rubik: SIL Open Font License, see fonts/. */
+@font-face{font-family:"Fredoka";font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fredoka-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fredoka";font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fredoka-hebrew.woff2) format("woff2");unicode-range:U+0020,U+0307-0308,U+0590-05FF,U+20AA,U+FB1D-FB4F}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/rubik-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rubik";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/rubik-hebrew.woff2) format("woff2");unicode-range:U+0020,U+0307-0308,U+0590-05FF,U+20AA,U+FB1D-FB4F}
 /* World colours are set by app.js on :root from the chosen world: one fixed palette per world, in both light and dark device themes. */
 :root{--bg1:#0E0E36;--bg2:#2A1C6E;--card:#1C1C52;--line:#34347A;--ink:#fff;--soft:#C2C4F0;--acc:#FFD166;--accInk:#1A1446;--disp:"Fredoka","Rubik",system-ui,sans-serif}
 /* no pinch or double-tap zoom; scrolling and swiping still work */
@@ -86,13 +89,13 @@ nav.tabs svg{width:26px;height:26px}
 for(const e of ["gesturestart","gesturechange"])document.addEventListener(e,x=>x.preventDefault(),{passive:false});
 document.addEventListener("touchmove",x=>{if(x.touches.length>1&&x.cancelable)x.preventDefault()},{passive:false});
 </script>
-<script src="art.js?v=31"></script>
-<script src="quiz.js?v=31"></script>
-<script src="quiz2.js?v=31"></script>
-<script src="quiz3.js?v=31"></script>
-<script src="quiz4.js?v=31"></script>
-<script src="quiz5.js?v=31"></script>
-<script src="words.js?v=31"></script>
-<script src="app.js?v=31"></script>
+<script src="art.js?v=32"></script>
+<script src="quiz.js?v=32"></script>
+<script src="quiz2.js?v=32"></script>
+<script src="quiz3.js?v=32"></script>
+<script src="quiz4.js?v=32"></script>
+<script src="quiz5.js?v=32"></script>
+<script src="words.js?v=32"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>
